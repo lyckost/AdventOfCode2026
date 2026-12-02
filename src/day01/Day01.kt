@@ -12,7 +12,7 @@ fun main() {
     partTwo(lines)
 }
 
-fun partOne(lines: List<String>) {
+private fun partOne(lines: List<String>) {
     val map = hashMapOf<Int, Int>()
     val maxHeap = PriorityQueue<Pair<Int, Int>> { p1, p2 -> p2.second - p1.second }
     for (line in lines) {
@@ -30,7 +30,7 @@ fun partOne(lines: List<String>) {
     println(res) // 236505828
 }
 
-fun partTwo(lines: List<String>) {
+private fun partTwo(lines: List<String>) {
     val map = hashMapOf<Int, Int>()
     val minHeap = PriorityQueue<Pair<Int, Int>> { p1, p2 -> p1.second - p2.second }
     for (line in lines) {
